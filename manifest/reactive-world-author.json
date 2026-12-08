@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "workshop_id": "1358096888",
+  "content_manifest": "9060210334662873670",
+  "author": "Shidan",
+  "author_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+  "files": [
+    {
+      "path": "Empty Mesh.mesh",
+      "bytes": 2319,
+      "sha256": "4ae12373be4f8c33207063c4dc357cb4c6c2fba9398f003e917be6de64bf0657"
+    },
+    {
+      "path": "Reactive World.mod",
+      "bytes": 1759891,
+      "sha256": "78ce961f5bd9fb32a8bff1fb072867031acb4511a8b5d9d467753713e01846e1"
+    },
+    {
+      "path": "_Reactive World.img",
+      "bytes": 393766,
+      "sha256": "21287fac24ec4082f3a8198880751d3cebcbd37e616834424a5bc39c466b6910"
+    },
+    {
+      "path": "_Reactive World.info",
+      "bytes": 466,
+      "sha256": "335e28c88fe857413ee5271d107f00f38a6b9ca833adfd5fc5bed8dd109149ff"
+    },
+    {
+      "path": "character/bodies/Grindan.bod2",
+      "bytes": 1491,
+      "sha256": "1a668bde56b9d8a7da368583deeb8379268d449921dff53a8880e963fd7eb957"
+    },
+    {
+      "path": "character/bodies/Hadriel.bod2",
+      "bytes": 1495,
+      "sha256": "cae656f1345615e30a04c2a0ab306438ff32b934dc3d69c76d6319836cbc32c3"
+    },
+    {
+      "path": "character/bodies/Nemica.bod2",
+      "bytes": 1490,
+      "sha256": "59e9c4b3b8534bb46736fc9d36c8928ecbbb1840b288f171eb641b3daec664f7"
+    },
+    {
+      "path": "leveldata/interiors.level",
+      "bytes": 464069,
+      "sha256": "968e92edd6982522cf9561922a0326cbd79d5f8e93082cd4596e6815827d792d"
+    },
+    {
+      "path": "leveldata/leveldata.level",
+      "bytes": 118879,
+      "sha256": "c19f91a2caf416ac8afd4a58a9d535c9d36e935b7d05ed2ce0a26a87be621fb2"
+    },
+    {
+      "path": "leveldata/zone.10.45.zone",
+      "bytes": 12585,
+      "sha256": "08c28cc39791d15fde57d0e32dc54c0eac004ed301b5d9f236f7f357f8bd9866"
+    },
+    {
+      "path": "leveldata/zone.14.35.zone",
+      "bytes": 75085,
+      "sha256": "c79b83724f99dad186a785c2fa5e4680e31dc8c108d00db1d5fb69ac8cd385b0"
+    },
+    {
+      "path": "leveldata/zone.14.36.zone",
+      "bytes": 3883,
+      "sha256": "579bfe2f8513d9a217b008f0e9c22817000f91a649504c67982bb47b9add9292"
+    },
+    {
+      "path": "leveldata/zone.18.7.zone",
+      "bytes": 9293,
+      "sha256": "bb5eec2f51049fb3f4d213bf5f1f796efcea987053859c4ef4cf1db47175131b"
+    },
+    {
+      "path": "leveldata/zone.18.9.zone",
+      "bytes": 60663,
+      "sha256": "c2983641eb67d7dc7001788b6c2db1a5bab93fe889e043aaf819fb95c1bfea0f"
+    },
+    {
+      "path": "leveldata/zone.2.9.zone",
+      "bytes": 7955,
+      "sha256": "e1b910aca2eb408034a7b975c8093b7ed91327c642ce8c1abefe795971ddc069"
+    },
+    {
+      "path": "leveldata/zone.20.19.zone",
+      "bytes": 7940,
+      "sha256": "2704b62050bd1d6a308b1ce988fed929ba7fd32ae0b71559f38678e0753ccc4c"
+    },
+    {
+      "path": "leveldata/zone.20.32.zone",
+      "bytes": 10234,
+      "sha256": "34584257a629fda33ade7340e8098eace3639669d9dc615f40f3afa38cec6b67"
+    },
+    {
+      "path": "leveldata/zone.21.19.zone",
+      "bytes": 178169,
+      "sha256": "1050182d57a4d3c5f93cd0533eb8135eee89344b44d0409373ffec8e3323ebf9"
+    },
+    {
+      "path": "leveldata/zone.21.20.zone",
+      "bytes": 96283,
+      "sha256": "5b35ce62ea50e985f4a72969118623dc0db807f7e306dee16f27e241df6f21bd"
+    },
+    {
+      "path": "leveldata/zone.22.19.zone",
+      "bytes": 55949,
+      "sha256": "9e23c9721c6e775f2608e8e9048aab3d5c01f40c5bbb6fff1949602aa7a2fe2c"
+    },
+    {
+      "path": "leveldata/zone.22.20.zone",
+      "bytes": 75017,
+      "sha256": "93d33f1cd27c1c6e758787308276d3addbc94703cff6eae72b456921334a1ae2"
+    },
+    {
+      "path": "leveldata/zone.23.18.zone",
+      "bytes": 252254,
+      "sha256": "dec7ad437c24875fba298efeefffa35a8d3c64ea9e497212b2529bb392c04c59"
+    },
+    {
+      "path": "leveldata/zone.23.19.zone",
+      "bytes": 3057,
+      "sha256": "32489a9d159bfabca4687c62322ad968e66b6d8efd49b9957ffbd5adc6626ce7"
+    },
+    {
+      "path": "leveldata/zone.23.20.zone",
+      "bytes": 741,
+      "sha256": "ece687634a17acadd2780c5fd3bdfa699420660f13403975bdadfd03fba741ef"
+    },
+    {
+      "path": "leveldata/zone.24.18.zone",
+      "bytes": 22843,
+      "sha256": "ba286c02702a405bf094977a0ed99035cbcdc49079873f4b2d33529cffada095"
+    },
+    {
+      "path": "leveldata/zone.28.25.zone",
+      "bytes": 2771,
+      "sha256": "fb4227713ea166d86d238690f5df697d7ef9ea232590cbdd344fc4669d86e9df"
+    },
+    {
+      "path": "leveldata/zone.29.28.zone",
+      "bytes": 6003,
+      "sha256": "ecb021b9ba037396a66d03929be6d255a6200515e7cd5aa3267c17cfe4f0a273"
+    },
+    {
+      "path": "leveldata/zone.48.13.zone",
+      "bytes": 5045,
+      "sha256": "5acf801fb1126eeefdce3c0225044ddcf6db6ec6adf3d4efefa4b476158b64e2"
+    }
+  ],
+  "translation": {
+    "bytes": 960797,
+    "sha256": "21e3ab45fbc925a2ac6858204361389fdc86c418d2b84a33c1ad7d08060bd3d4"
+  },
+  "expected_ru_sha256": "3c2797f7e064e6bd29de87534fb7d9cf97e2ee4da9bcbd2ec64cfb7aa304264c"
+}

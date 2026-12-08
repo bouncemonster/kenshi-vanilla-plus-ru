@@ -1,0 +1,11 @@
+Kenshi · Vanilla+ RU
+
+Reactive World с русским слоем, новыми боевыми анимациями, повторяемыми диалогами, русской картой и тремя аккуратно выбранными пакетами ресурсов. Мир сохраняет характер Kenshi и заметнее реагирует на действия отряда.
+
+Состав: Compressed Textures Project Workshop manifest 1788854427534646045; Water Optimizer manifest 5719792953354711788; KPM Performance Particles manifest 2673804959712382421; Good Map Rework — Map & Icons RUS manifest 2301864060839331305; More Combat Animation manifest 6185457845051677047; Let’s Talk manifest 7439891269622003256; Reactive World + RU manifest 9060210334662873670 + RU3509.
+
+Семь модов установлены, русское главное меню отрисовано. Проверочные нажатия в меню не дали реакции; закрытие через оконный менеджер завершило приложение с кодом 1. Управление и штатный выход этой ревизии пока не приняты. Словарь RU3509 восстановлен в открытом исходном виде.
+
+Подробности: https://kenshi-vanilla-plus-ru.pages.dev/
+Исходники: https://github.com/bouncemonster/kenshi-vanilla-plus-ru
+Все проекты: https://simundis.com/vanilla-plus/

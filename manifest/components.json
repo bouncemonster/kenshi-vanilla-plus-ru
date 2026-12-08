@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "project": "Kenshi · Vanilla+ RU",
+  "revision": "2026.12.08-r2",
+  "date": "2026-12-09",
+  "game_version": "Kenshi 1.0.68 · Steam build 13871665",
+  "components": [
+    {
+      "name": "Compressed Textures Project",
+      "version": "Workshop manifest 1788854427534646045",
+      "workshop_id": "1649794243",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1649794243",
+      "role": "Уменьшенные текстуры для снижения нагрузки на видеопамять и объёма загрузки; установлен целиком.",
+      "author": "FG"
+    },
+    {
+      "name": "Water Optimizer",
+      "version": "manifest 5719792953354711788",
+      "workshop_id": "2974077189",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2974077189",
+      "role": "Более экономичные ресурсы воды; выбран совместимый с Compressed Textures вариант.",
+      "author": "SCARaw"
+    },
+    {
+      "name": "KPM Performance Particles",
+      "version": "manifest 2673804959712382421",
+      "workshop_id": "2800302311",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2800302311",
+      "role": "Оптимизированные ресурсы частиц; сочетается с выбранными текстурами, без PSO.",
+      "author": "Kindrad"
+    },
+    {
+      "name": "Good Map Rework — Map & Icons RUS",
+      "version": "manifest 2301864060839331305",
+      "workshop_id": "3726530358",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3726530358",
+      "role": "Карта с русскими обозначениями, дорогами и значками для путешествий.",
+      "author": "Химари"
+    },
+    {
+      "name": "More Combat Animation",
+      "version": "manifest 6185457845051677047",
+      "workshop_id": "1691422256",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1691422256",
+      "role": "Боевые движения, зависящие от оружия и навыка; отдельный неизменённый мод автора.",
+      "author": "AGO"
+    },
+    {
+      "name": "Let’s Talk",
+      "version": "manifest 7439891269622003256",
+      "workshop_id": "1575316590",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1575316590",
+      "role": "Повторное появление части обычных реплик через время; мир и спутники реже замолкают навсегда.",
+      "author": "BLKCandy"
+    },
+    {
+      "name": "Reactive World + RU",
+      "version": "manifest 9060210334662873670 + RU3509",
+      "workshop_id": "1358096888",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+      "role": "Изменения фракций и поселений в ответ на судьбу ключевых персонажей, конфликты бандитов и племён; сохранён русский слой.",
+      "author": "Shidan; русский слой проекта"
+    }
+  ],
+  "load_order": [
+    "Compressed Textures Project.mod",
+    "Water Optimizer.mod",
+    "KPM_Performance_Particles.mod",
+    "Good Map Rework - Map & Icons.mod",
+    "More Combat Animation.mod",
+    "Let's Talk.mod",
+    "Reactive World.mod"
+  ],
+  "installation": {
+    "status": "INSTALLED_EXACT_READBACK_NOT_NATIVE_VERIFIED",
+    "profile_sha256": "b3739bbf890e2837f7ec773c64aa7d9b377f1d31611197ab5b187a6e1d1aa124",
+    "added_items": [
+      "1649794243",
+      "2974077189",
+      "2800302311",
+      "3726530358",
+      "1691422256",
+      "1575316590"
+    ],
+    "finished_utc": "2026-12-08T20:45:19.734936+00:00",
+    "save_files_read_or_written": false
+  },
+  "public_package_scope": "source, manifests, owned translation changes, settings and stage-only recipe; no game or third-party binary mirror",
+  "retained_ru": {
+    "author_workshop_item": "1358096888",
+    "author_manifest": "9060210334662873670",
+    "ru_sha256": "3c2797f7e064e6bd29de87534fb7d9cf97e2ee4da9bcbd2ec64cfb7aa304264c",
+    "translation_fields": 3509,
+    "public_source": "translations/reactive-world-ru3509.json",
+    "rebuild_script": "scripts/build_rw_ru.py",
+    "recovered_fields": 3509
+  },
+  "native_acceptance": {
+    "scope": "menu rendering only; input/normal exit not accepted",
+    "application_exit_code": 1,
+    "personal_world_opened": false,
+    "status_text": "Семь модов установлены, русское главное меню отрисовано. Проверочные нажатия в меню не дали реакции; закрытие через оконный менеджер завершило приложение с кодом 1. Управление и штатный выход этой ревизии пока не приняты. Словарь RU3509 восстановлен в открытом исходном виде.",
+    "evidence_sha256": {
+      "kenshi-final-diagnostic.json": "5e99cfeec63638f76aea244a706e005b9f242f06a4133c29e528405cf39c27aa",
+      "kenshi-accepted-log-diff.json": "bed31eb06c97fe3aa01d6d0b6f3000c0d9de60df1cabed301bece330b4999844",
+      "kenshi-recovered-ru.json": "ed1c8e6f255d6b6932e5cff3b998929f4829e0e91f6e0978e2fa8ed433d844ca"
+    }
+  }
+}
