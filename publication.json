@@ -4,8 +4,27 @@
   "pages_project": "kenshi-vanilla-plus-ru",
   "pages_directory": "pages",
   "pages_url": "https://kenshi-vanilla-plus-ru.pages.dev/",
-  "publication_state": "source_ready_not_yet_published",
+  "publication_state": "source_published",
   "steam_guide_state": "draft_source_only_no_guide_id",
   "no_existing_game_repository_found_by_owner": true,
-  "pages_mode": "self_contained_worker_direct_upload_empty_assets_manifest"
+  "pages_mode": "self_contained_worker_direct_upload_empty_assets_manifest",
+  "source_baseline_observation": {
+    "observed_utc": "2026-12-09T20:32:45.129905+00:00",
+    "branch": "main",
+    "local_head": "b1d26358acd019f41acd6b1b71c756540caaa32f",
+    "remote_main": "b1d26358acd019f41acd6b1b71c756540caaa32f",
+    "working_tree": "clean",
+    "primary_sha256": "805f77f58b770a44b3a72a14414ce7bb778042df1fd19fa10477076f38e88b9a"
+  },
+  "pages_observation_before_this_update": {
+    "observed_utc": "2026-12-09T20:21:27.529620+00:00",
+    "http_status": 200,
+    "html_sha256": "1ad5e4d4608bb78afada155e8752d11f172ca7d8fb1ed41227644c0f3077e302",
+    "source_site_sha256": "1ad5e4d4608bb78afada155e8752d11f172ca7d8fb1ed41227644c0f3077e302",
+    "source_worker_sha256": "b8974d0a668d40fa21057a2138ba476163925c2127d5e4c3ba902b29dc977051",
+    "matches_source_site": true,
+    "matches_source_worker_embedded_html": true,
+    "primary_sha256": "7876a67920ca9f062e9249c6ea268d7d50be6e6d220bdf09c3a7d5e66a56826e"
+  },
+  "pages_status_update": "prepared_source_requires_separate_deployment_and_fresh_readback"
 }

@@ -96,35 +96,56 @@
     "recovered_fields": 3509
   },
   "native_acceptance": {
-    "scope": "Russian menu visual pointer/hover/click and GUI Quit accepted; application returned 1, not a full native/gameplay PASS",
-    "status": "MENU_INPUT_AND_GUI_EXIT_CONFIRMED_APPLICATION_EXIT_1",
-    "application_exit_code": 1,
-    "wineserver_wait_exit_code": 0,
-    "exit_requested_from_game_menu": true,
-    "gui_shutdown_logged": true,
-    "native_process_absent_after_exit": true,
-    "launcher_sent_forced_signals": false,
-    "native_exit_utc": "2026-12-08T22:08:53Z",
-    "zero_application_exit_verified": false,
-    "personal_world_opened": false,
-    "new_seven_mod_world_created": false,
-    "new_seven_mod_save_reload_verified": false,
-    "full_gameplay_verified": false,
+    "observed_date": "2026-12-09",
+    "status": "SAVE_COLD_PASS_APPLICATION_EXIT_1",
+    "status_text": "9 декабря 2026 года семимодовый состав прошёл создание отдельного QA-сохранения и загрузку новым процессом: собственный персонаж, отряд и инвентарь восстановились. Оба выхода через меню произошли без принудительных сигналов, но приложение вернуло код 1 при успешном ожидании с кодом 0. Сохранение и повторная загрузка приняты; чистый выход 0 остаётся открытым. Исходный словарь RU3509 опубликован.",
+    "acceptance_file": "docs/verification/2026-12-09-expanded-native.json",
+    "acceptance_sha256": "2634a72512e3037d167746e80af5ac4efdd536a8fc216b44031d7c6908be1d25",
+    "scope": "Current seven-mod composition; new separate QA save and new-process restore; application exit 1 remains open",
     "physical_controller_verified": false,
-    "status_text": "Семь модов установлены; русское главное меню реагирует на игровой курсор и клик. Выход выполнен через меню: код приложения 1, ожидание wineserver — 0, принудительных сигналов не было. Новая кампания и сохранение с семью модами ещё не проверены. Словарь RU3509 восстановлен в открытом исходном виде.",
-    "root_visual_observation": {
-      "game_cursor_and_exit_gold_hover_confirmed": true,
-      "frame_sha256": "d99d08e2d9647ae9264c8929cfbe895fcd1348b02b5a3f3f7d80d01904d75052",
-      "source": "Owner/root visual review of the exact captured frame, followed by one GUI Exit click; the motion adapter alone intentionally reports visual acceptance pending."
-    },
-    "evidence_sha256": {
-      "kenshi-corrected-focus-motion-01.json": "6e6db1afcf2d654a25d8ac1239999c5cfbfa14c338349f5a3a813283849c4cb0",
-      "kenshi-corrected-terminal-01.json": "16a6a9d14966faa552ca2dac487d6c4db3cd3d4ed83d182f1b766f542d6bf8a4"
-    },
-    "historical_evidence_sha256": {
-      "kenshi-final-diagnostic.json": "5e99cfeec63638f76aea244a706e005b9f242f06a4133c29e528405cf39c27aa",
-      "kenshi-accepted-log-diff.json": "bed31eb06c97fe3aa01d6d0b6f3000c0d9de60df1cabed301bece330b4999844",
-      "kenshi-recovered-ru.json": "ed1c8e6f255d6b6932e5cff3b998929f4829e0e91f6e0978e2fa8ed433d844ca"
+    "full_gameplay_verified": false,
+    "application_exit_codes": [
+      1,
+      1
+    ],
+    "wait_exit_codes": [
+      0,
+      0
+    ],
+    "zero_application_exit_verified": false
+  },
+  "native_acceptance_history": [
+    {
+      "scope": "Russian menu visual pointer/hover/click and GUI Quit accepted; application returned 1, not a full native/gameplay PASS",
+      "status": "MENU_INPUT_AND_GUI_EXIT_CONFIRMED_APPLICATION_EXIT_1",
+      "application_exit_code": 1,
+      "wineserver_wait_exit_code": 0,
+      "exit_requested_from_game_menu": true,
+      "gui_shutdown_logged": true,
+      "native_process_absent_after_exit": true,
+      "launcher_sent_forced_signals": false,
+      "native_exit_utc": "2026-12-08T22:08:53Z",
+      "zero_application_exit_verified": false,
+      "personal_world_opened": false,
+      "new_seven_mod_world_created": false,
+      "new_seven_mod_save_reload_verified": false,
+      "full_gameplay_verified": false,
+      "physical_controller_verified": false,
+      "status_text": "Семь модов установлены; русское главное меню реагирует на игровой курсор и клик. Выход выполнен через меню: код приложения 1, ожидание wineserver — 0, принудительных сигналов не было. Новая кампания и сохранение с семью модами ещё не проверены. Словарь RU3509 восстановлен в открытом исходном виде.",
+      "root_visual_observation": {
+        "game_cursor_and_exit_gold_hover_confirmed": true,
+        "frame_sha256": "d99d08e2d9647ae9264c8929cfbe895fcd1348b02b5a3f3f7d80d01904d75052",
+        "source": "Owner/root visual review of the exact captured frame, followed by one GUI Exit click; the motion adapter alone intentionally reports visual acceptance pending."
+      },
+      "evidence_sha256": {
+        "kenshi-corrected-focus-motion-01.json": "6e6db1afcf2d654a25d8ac1239999c5cfbfa14c338349f5a3a813283849c4cb0",
+        "kenshi-corrected-terminal-01.json": "16a6a9d14966faa552ca2dac487d6c4db3cd3d4ed83d182f1b766f542d6bf8a4"
+      },
+      "historical_evidence_sha256": {
+        "kenshi-final-diagnostic.json": "5e99cfeec63638f76aea244a706e005b9f242f06a4133c29e528405cf39c27aa",
+        "kenshi-accepted-log-diff.json": "bed31eb06c97fe3aa01d6d0b6f3000c0d9de60df1cabed301bece330b4999844",
+        "kenshi-recovered-ru.json": "ed1c8e6f255d6b6932e5cff3b998929f4829e0e91f6e0978e2fa8ed433d844ca"
+      }
     }
-  }
+  ]
 }

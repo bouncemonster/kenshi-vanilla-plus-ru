@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "observed_date": "2026-12-09",
+  "game_version": "1.0.68 - x64 (Newland)",
+  "steam_build": "13871665",
+  "active_mod_count": 7,
+  "save_cold_restore": "PASS",
+  "clean_exit_gate": "OPEN_NONZERO_1_REPRODUCED",
+  "scope": "New separate QA save with the current seven-mod Expanded composition",
+  "actions": "Selected own character, short right-click walk, inventory inspection, named manual save",
+  "save": {
+    "files": 36,
+    "old_files_unchanged": 76,
+    "success_frame_sha256": "0f968494d1598c3a67e4f2bf4b7da174c5d62c97acb6e04879f9a81c10ddf78d"
+  },
+  "cold": {
+    "observed_utc": "2026-12-09T17:39:40.422926Z",
+    "world_frame_sha256": "165e8625ef4ed37f7b66ff08e45b4f5a9abb752ed6dd20a6eccb56c9b8ce7040",
+    "inventory_frame_sha256": "5e17d86cbd8eea595899f0ed298795f13c68417b16dbd14bd1f25dfc07bf7df2",
+    "saved_bytes_unchanged_after_cold_exit": true
+  },
+  "restored": [
+    "Own character and nonempty squad",
+    "Market location relative to tents and stairs",
+    "Weapon II and trousers; inventory weight 3/16"
+  ],
+  "sessions": [
+    {
+      "number": 1,
+      "exit_utc": "2026-12-09T17:35:07Z",
+      "application_returncode": 1,
+      "wait_returncode": 0,
+      "signals_sent": false,
+      "game_pid_gone": true
+    },
+    {
+      "number": 2,
+      "exit_utc": "2026-12-09T17:41:19Z",
+      "application_returncode": 1,
+      "wait_returncode": 0,
+      "signals_sent": false,
+      "game_pid_gone": true
+    }
+  ],
+  "primary": {
+    "receipt": "kenshi-acceptance.json",
+    "bytes": 2101,
+    "sha256": "fd364568aadb9d858e48d51ef15cd0c38b010a14a3b11a48d1daa21056915322"
+  },
+  "limits": [
+    "Code1 is from Proton/Wine/application child wait; individual PE origin not proven",
+    "Clean exit0 remains unmet",
+    "No full ReactiveWorld events/long combat/FPS/all-RU acceptance",
+    "Application status 1 and successful wait status 0 are separate results",
+    "Game time advanced after load; not every character statistic or time value is claimed unchanged",
+    "No physical-controller acceptance"
+  ],
+  "source_packaging": "Native observations belong to the owner/root; this documentation candidate did not run games"
+}
