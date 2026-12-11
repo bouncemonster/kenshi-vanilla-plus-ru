@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "date_utc": "2026-12-11",
+  "game_version": "1.0.68",
+  "steam_build": "13871665",
+  "action": "Ordinary Quit action in the main menu of the seven-mod profile",
+  "executable": "kenshi_x64.exe",
+  "executable_sha256": "a596ab4e407c67b58599c54ffb32dc1bf2b64510cdebd3fa9359ef05a576aeb1",
+  "launcher_sha256": "c1ee3dae0aa08b290a5384cd68d7ca5367f924b2d4628f68df8da85e6b12496f",
+  "proton_script_sha256": "35ba91bd4b541cd964c94c54fc6c11a856402a0646475c7bf60ffc222ad3e847",
+  "display": "ARZOPA DP-1, 1920x1080@60",
+  "window_width": 1280,
+  "window_height": 800,
+  "window_frame_sha256": "1cf9694386210606dc2d14285df83e1d1461afa7865230742408849e9b9b9aaa",
+  "elapsed_seconds": 22.6,
+  "direct_process_exit_u32": 1,
+  "direct_process_exit_hex": "0x00000001",
+  "launcher_exit": 1,
+  "same_prefix_wait_exit_after_observer": 0,
+  "gui_shutdown_reported": true,
+  "calibration_values": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      305419896,
+      305419896
+    ],
+    [
+      259,
+      259
+    ]
+  ],
+  "game_configuration_unchanged": true,
+  "protected_saves_unchanged": true,
+  "test_world_files": 0,
+  "zero_exit_acceptance": "open"
+}
